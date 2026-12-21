@@ -914,6 +914,12 @@ are about, and it barely binds here anyway: the EU-wide queue is 0.007 GW and do
 this lever (residual 1e-4, from load redistributing between countries). Two mechanisms in one lever
 would have made neither checkable.
 
+The [research note on grid-enhancing technologies](grid-enhancing-technologies.md) examines a
+related question. When can weather-dependent line capacity serve extra data center load? The
+current annual model cannot resolve the hourly overlap between spare capacity and flexible jobs.
+The note outlines a test for that overlap and keeps temporary MW separate from the annual rate
+of new connections.
+
 **A correction to our own record.** The Luxembourg series in `levers.test.ts` read
 18.37 / 16.84 / 15.26 / 13.61%. It measures 18.35 / 16.83 / 15.24 / 13.59 — and did so before this
 change too, verified against the pre-#42 code. Those figures were measured after B1 and never

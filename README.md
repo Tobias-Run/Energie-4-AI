@@ -190,6 +190,7 @@ base stays `/` and nothing has to be configured.
 - 📚 [**Source base**](docs/sources.bib) — peer-reviewed anchors and planning/agency literature the model calibrates against
 - 🔍 [**Reviewer package**](docs/review-package.md) — start here for an external review: what to check, and the six weaknesses we already know about
 - 🧮 [**Model notes**](docs/model-notes.md) — module-by-module description of the running model, its calibration and its limits
+- [**Grid-enhancing technologies**](docs/grid-enhancing-technologies.md) — research note on weather-dependent line capacity, flexible AI workloads and how to distinguish additional demand served from relocation
 - 🌏 [**Kontrast China**](docs/kontrast-china.md) — outlook only: China's grid buildout and its 2026 AI-and-energy action plan, as a counterfactual to Europe's connection constraint. Nothing in it enters the model (German)
 - 📊 [**Fallstudien**](docs/fallstudien.md) — three worked case studies with permalinks and screenshots (German)
 - ⚖️ [**Data usage & fair use statement**](docs/DISCLAIMER.md) — external data are used for scientific research and education; provenance rules and takedown contact
